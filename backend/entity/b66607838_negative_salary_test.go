@@ -17,7 +17,6 @@ func TestEmployeesgnamefail(t *testing.T) {
 	}
 	ok, err := govalidator.ValidateStruct(employees)
 
-	// คาดหวัง: ไม่ผ่าน (false) และเจอ Error message ที่กำหนด
 	g.Expect(ok).To(BeFalse())
 	g.Expect(err).ToNot(BeNil())
 	g.Expect(err.Error()).To(ContainSubstring("Invalid Student ID format"))
