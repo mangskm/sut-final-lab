@@ -7,7 +7,7 @@ import (
 	. "github.com/onsi/gomega"
 )
 
-func TestStudentProfileCorrect(t *testing.T) {
+func TestEmployeesCorrect(t *testing.T) {
 	g := NewGomegaWithT(t)
 
 	employees := Employees{
